@@ -152,8 +152,6 @@ npm install
 npm run dev
 ```
 
-The car model is not included, because its licence does not allow sharing it as a file. Download it from the link above as GLB and save it as `models/tesla_model_3_performance_2024.glb`.
-
 Press **Launch** or the space bar, and drag to look around. To see the results without any graphics, run `npm run check`.
 
 ## Files

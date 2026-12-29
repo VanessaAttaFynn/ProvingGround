@@ -1,5 +1,2 @@
 node_modules
 dist
-
-# The car model may not be shared as a file. See README.md.
-models/*.glb
