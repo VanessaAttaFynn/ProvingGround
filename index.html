@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proving Ground</title>
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body data-state="ready">
+<canvas id="view" tabindex="0" role="img" aria-label="A Tesla Model 3 Performance on a night test track. Drag to look around."></canvas>
+
+<section id="compare" aria-label="Our car compared with the real car">
+  <table>
+    <thead><tr><th scope="col">Seconds</th><th scope="col">Ours</th><th scope="col">Real</th><th scope="col">Gap</th></tr></thead>
+    <tbody id="results"></tbody>
+  </table>
+  <p>Real times: <a href="https://www.edmunds.com/car-news/2024-tesla-model-3-performance-long-term-wrap-up.html" target="_blank" rel="noopener">Edmunds</a>, 2024 Tesla Model 3 Performance</p>
+</section>
+
+<section id="dash">
+  <div id="clock"><span id="time">0.00</span><small>seconds</small></div>
+  <div id="speedo"><span id="speed">0</span><div><small>km/h</small><small id="mph">0 mph</small></div></div>
+  <button id="launch" type="button">Launch</button>
+</section>
+<p id="said" aria-live="polite"></p>
+
+<div id="loading"><span id="status" role="status">Bringing out the car</span><div id="bar"><i></i></div></div>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
